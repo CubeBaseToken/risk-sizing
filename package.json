@@ -1,0 +1,10 @@
+{
+  "name": "risk-sizing",
+  "version": "0.1.0",
+  "description": "Small, dependency-free helpers for fixed-risk position sizing and R-multiples on USDT-margined perpetuals.",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["trading", "risk-management", "position-sizing", "crypto", "futures"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
